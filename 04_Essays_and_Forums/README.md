@@ -8,14 +8,14 @@ Esta sección recopila ensayos, foros y aportaciones escritas desarrolladas dura
 
 ## Actividades incluidas
 
-- Introductions
-- What is your personal definition of intelligence
-- What is intelligence
-- 100 Years of the Tech Revolution
-- Sistema de Autobuses Autónomos en el Colegio
-- PEAS of Spot: Boston Dynamics Multipurpose Robot
-- Is AI real intelligence that is Artificial
-- AI and Society: Ethical Impact Analysis
+- [Introductions](Introductions/)
+- [What is your personal definition of intelligence](Personal_Definition_of_Intelligence/)
+- [What is intelligence](What_Is_Intelligence/)
+- [100 Years of the Tech Revolution](100_of_tech_revolution/)
+- [PEAS for Agents](PEAS_for_Agents/)
+- [PEAS of Spot: Boston Dynamics Multipurpose Robot](PEAS_of_Spot/)
+- [Is AI real intelligence that is Artificial](AI_Real_Intelligence/)
+- [AI and Society: Ethical Impact Analysis]()
 
 ---
 
