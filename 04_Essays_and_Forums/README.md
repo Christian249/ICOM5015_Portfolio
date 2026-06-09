@@ -2,112 +2,38 @@
 
 ## Propósito de esta sección
 
-Esta sección recopila ensayos, foros y aportaciones escritas desarrolladas durante el curso ICOM5015/CIIC5015 Artificial Intelligence. Su propósito es evidenciar pensamiento crítico, comunicación escrita y capacidad para conectar conceptos técnicos de AI con preguntas filosóficas, éticas, académicas y profesionales.
-
-A diferencia de los quizzes o programming assignments, estas actividades se enfocaron más en argumentar, reflexionar y analizar. Me ayudaron a pensar no solo en cómo funcionan los sistemas de Artificial Intelligence, sino también en qué significan, cómo deben usarse y qué responsabilidades implican.
+Esta sección recopila ensayos, foros y aportaciones escritas desarrolladas durante el curso ICOM5015/CIIC5015 Artificial Intelligence. El propósito es incluir evidencia de participación, resumir los puntos principales de cada actividad y reflexionar sobre cómo estas discusiones profundizaron mi comprensión de los conceptos y prácticas de AI. A diferencia de los quizzes o programming assignments, estas actividades se enfocaron más en argumentar, analizar y reflexionar. Me ayudaron a pensar no solo en cómo funcionan los sistemas de Artificial Intelligence, sino también en qué significan, cómo deben evaluarse y qué responsabilidades implican.
 
 ---
 
 ## Actividades incluidas
 
-- [Introductions](Introductions/)
-- [What is your personal definition of intelligence](Personal_Definition_of_Intelligence/)
-- [What is intelligence](What_Is_Intelligence/)
-- [Definitions of critical thinking](Critical_Thinking/)
-- [Is Python fast or slow? Report](Python_Fast_or_Slow/)
-- [Is AI real intelligence that is Artificial](AI_Real_Intelligence/)
-- [AI and Society: Ethical Impact Analysis](Ethical_Impact_Analysis/)
+- Introductions
+- What is your personal definition of intelligence
+- What is intelligence
+- 100 Years of the Tech Revolution
+- Sistema de Autobuses Autónomos en el Colegio
+- PEAS of Spot: Boston Dynamics Multipurpose Robot
+- Is AI real intelligence that is Artificial
+- AI and Society: Ethical Impact Analysis
 
 ---
 
 ## Resumen de actividades y aprendizajes
 
-| Actividad | Enfoque principal | Aprendizaje principal |
+| Actividad | Punto principal | Aprendizaje principal |
 |---|---|---|
-| `Introductions` | Presentación personal, expectativas y punto de partida en el curso. | Me ayudó a identificar mi conocimiento inicial y mis metas de aprendizaje. |
-| `What is your personal definition of intelligence` | Definición personal de inteligencia. | Me permitió comparar mi definición intuitiva con conceptos formales como `rational agents`. |
-| `What is intelligence` | Discusión amplia sobre el significado de inteligencia. | Me ayudó a distinguir inteligencia humana, AI funcional y comportamiento inteligente. |
-| `Definitions of critical thinking` | Pensamiento crítico, evidencia y evaluación de ideas. | Me ayudó a entender que usar AI requiere verificar, cuestionar y justificar respuestas. |
-| `Is Python fast or slow? Report` | Desempeño de Python y eficiencia computacional. | Me ayudó a conectar programación, complejidad y decisiones de ingeniería en AI. |
-| `Is AI real intelligence that is Artificial` | Debate sobre si AI puede considerarse inteligencia real. | Me ayudó a diferenciar comportamiento inteligente, `LLMs`, razonamiento y conciencia humana. |
-| `AI and Society: Ethical Impact Analysis` | Impacto ético y social de AI. | Me ayudó a analizar privacidad, sesgos, transparencia, accountability y responsabilidad humana. |
-
----
-
-## Temas transversales
-
-Estas actividades se conectan con varios temas importantes del curso:
-
-- `Artificial Intelligence`
-- `Intelligence`
-- `Rational agents`
-- `Critical thinking`
-- `Large Language Models (LLMs)`
-- `Generative AI`
-- `Prompt engineering`
-- `Search`
-- `Constraint Satisfaction Problems (CSP)`
-- `Logic Agents`
-- `Hybrid systems`
-- `Ethics`
-- `Responsible AI`
-- `Academic integrity`
-- `Human oversight`
-- `Verification`
-- `Bias`
-- `Privacy`
-- `Accountability`
-
----
-
-## Estructura recomendada para la evidencia
-
-Cada folder de esta sección puede incluir una carpeta `evidence/` con:
-
-- texto final del foro o ensayo,
-- screenshot de Moodle,
-- PDF o documento entregado,
-- link a la publicación,
-- comentarios de compañeros,
-- retroalimentación del profesor,
-- reflexión individual,
-- versión revisada o corregida.
-
-La meta no es solamente demostrar que participé, sino evidenciar qué aprendí y cómo conecté la actividad con los conceptos del curso.
+| Introductions | Presentación personal e intereses relacionados con AI. | Me ayudó a identificar mi motivación inicial para estudiar Artificial Intelligence. |
+| What is your personal definition of intelligence | Definición personal de inteligencia como aprender, adaptarse y razonar. | Me permitió conectar mi idea inicial con conceptos como rational agents y toma de decisiones. |
+| What is intelligence | Comparación entre definiciones psicológicas, neurobiológicas y educativas de inteligencia. | Me ayudó a entender que la inteligencia puede analizarse como función, mecanismo o medición. |
+| 100 Years of the Tech Revolution | Relación entre AI moderna, LLMs, AI agents, n8n y vehículos autónomos. | Me ayudó a conectar avances recientes con el concepto de rational agents. |
+| Sistema de Autobuses Autónomos en el Colegio | Propuesta de autobuses autónomos en el RUM usando PEAS. | Me ayudó a aplicar performance measure, environment, actuators y sensors a un sistema real. |
+| PEAS of Spot: Boston Dynamics Multipurpose Robot | Análisis de Spot como agente inteligente. | Me ayudó a entender cómo PEAS y los tipos de agentes aplican a robótica real. |
+| Is AI real intelligence that is Artificial | Debate sobre si AI puede considerarse inteligencia verdadera. | Me ayudó a distinguir inteligencia funcional de inteligencia humana plena. |
+| AI and Society: Ethical Impact Analysis | Análisis ético del impacto social de AI. | Me ayudó a analizar privacidad, vigilancia, desigualdad, beneficios, riesgos y gobernanza responsable. |
 
 ---
 
 ## Reflexión general
 
-Estas actividades me ayudaron a desarrollar una visión más crítica de Artificial Intelligence. En particular, me hicieron pensar en la diferencia entre parecer inteligente y razonar de manera confiable. También me ayudaron a analizar las implicaciones éticas del uso de AI en contextos reales.
-
-Una de las ideas más importantes que desarrollé fue que AI no debe evaluarse solo por su capacidad de producir resultados. También debe evaluarse por su confiabilidad, transparencia, impacto social, limitaciones y responsabilidad humana. Esto fue especialmente importante al estudiar `LLMs`, porque estos modelos pueden producir respuestas muy convincentes, pero no siempre correctas o verificables.
-
-También entendí que los temas técnicos y los temas éticos no están separados. Conceptos como `performance measure`, `rational agents`, `Logic Agents`, `Search` and `Hybrid systems` tienen implicaciones directas en cómo se diseñan, se validan y se usan los sistemas de AI. Por ejemplo, una mala medida de desempeño puede llevar a decisiones dañinas, y un sistema sin verificación puede amplificar errores o sesgos.
-
-En conjunto, esta sección demuestra mi progreso en comunicación escrita, argumentación y pensamiento crítico. Las actividades me ayudaron a pasar de una visión general de AI a una visión más analítica, donde importa tanto la capacidad técnica como la responsabilidad profesional.
-
----
-
-## Cómo validar esta sección
-
-Para que esta sección esté completa, cada actividad debe responder:
-
-1. ¿Cuál era la pregunta o tema principal?
-2. ¿Cuál fue mi postura o aportación?
-3. ¿Qué conceptos del curso conecté?
-4. ¿Qué aprendí de la actividad?
-5. ¿Qué evidencia incluí?
-6. ¿Qué mejoraría si volviera a hacerla?
-
----
-
-## Pendientes de evidencia
-
-- [ ] Añadir screenshot o texto final de `Introductions`.
-- [ ] Añadir evidencia de `What is your personal definition of intelligence`.
-- [ ] Añadir evidencia de `What is intelligence`.
-- [ ] Añadir evidencia de `Definitions of critical thinking`.
-- [ ] Añadir PDF o screenshot de `Is Python fast or slow? Report`.
-- [ ] Añadir evidencia de `Is AI real intelligence that is Artificial`.
-- [ ] Añadir documento final o screenshot de `AI and Society: Ethical Impact Analysis`.
+Estas actividades me ayudaron a desarrollar una visión más crítica de Artificial Intelligence. Al principio del curso, pensaba en AI principalmente como una tecnología capaz de producir respuestas, automatizar tareas o resolver problemas. Sin embargo, los foros y ensayos me ayudaron a ver que AI también implica preguntas sobre inteligencia, responsabilidad, ética, confianza, evidencia y límites. Una de las ideas más importantes que reforcé fue que la inteligencia no debe evaluarse solo por apariencia. Un sistema puede parecer inteligente porque produce lenguaje fluido o toma decisiones rápidas, pero eso no significa necesariamente que tenga comprensión profunda o razonamiento verificable. Esta idea fue importante en los debates sobre LLMs, hallucinations, grounding y Hybrid systems. También aprendí que los conceptos técnicos del curso tienen consecuencias prácticas. Por ejemplo, PEAS no es solo una tabla; ayuda a definir qué debe optimizar un agente, dónde opera, cómo percibe y cómo actúa. Esto fue evidente en los foros sobre autobuses autónomos y el robot Spot. De la misma forma, temas como privacy, accountability, human oversight y Responsible AI muestran que diseñar AI requiere pensar en derechos, riesgos y supervisión humana. En conjunto, esta sección demuestra mi progreso en pensamiento crítico y comunicación escrita. Las actividades me ayudaron a conectar teoría con aplicaciones reales, comparar posturas, reconocer limitaciones y entender que AI debe evaluarse tanto por su capacidad técnica como por su impacto social.

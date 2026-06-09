@@ -2,7 +2,7 @@
 
 ## Descripción general del curso
 
-ICOM5015/CIIC5015 Artificial Intelligence fue un curso enfocado en estudiar los fundamentos de la inteligencia artificial desde la perspectiva de los `rational agents`. A lo largo del semestre, el curso presentó tanto métodos clásicos de AI como temas modernos relacionados con `Generative AI`, `Large Language Models (LLMs)` y `prompt engineering`.
+ICOM5015/CIIC5015 Artificial Intelligence fue un curso enfocado en estudiar los fundamentos de la inteligencia artificial desde la perspectiva de los `rational agents`. A lo largo del semestre, el curso presentó tanto métodos clásicos de AI como temas modernos relacionados con `Generative AI`y `Large Language Models (LLMs)`.
 
 Uno de los aprendizajes principales del curso fue entender que Artificial Intelligence no se limita a herramientas modernas como ChatGPT. AI también incluye el diseño de agentes capaces de percibir un `environment`, tomar decisiones, razonar bajo restricciones, resolver problemas mediante `Search`, usar `heuristics`, competir en escenarios adversariales, trabajar con `Constraint Satisfaction Problems (CSP)` y aplicar razonamiento lógico mediante `Logic Agents`.
 
@@ -22,7 +22,7 @@ Durante el curso se estudiaron los siguientes temas:
 - `Adversarial search`: `minimax`, `alpha-beta pruning`, `multiplayer games`, `stochastic games`, `expectiminimax`
 - `Constraint Satisfaction Problems (CSP)`: variables, domains, constraints, consistency
 - `Logic Agents`: propositional logic, syntax, semantics, entailment, inference, soundness, completeness
-- `Large Language Models (LLMs)`, `Generative AI` and `prompt engineering`
+- `Large Language Models (LLMs)` and `Generative AI`
 - Ethical implications of AI and responsible use of AI tools
 
 ---

@@ -1,115 +1,36 @@
 # Chapter 3 - Search
 
-## Descripción del assignment
+## Entrega
 
-Este assignment trabajó el tema de `Solving Problems by Search`, uno de los fundamentos más importantes de Artificial Intelligence. El objetivo principal fue entender cómo un problema puede representarse formalmente como un espacio de estados y cómo un agente puede buscar una secuencia de acciones que lo lleve desde un `initial state` hasta un `goal state`.
+Este programming assignment incluye el código final y la evidencia correspondiente al assignment de Chapter 3 - Search. El trabajo se enfocó en resolver dos problemas relacionados con formulación de espacios de estado y algoritmos de búsqueda:
 
-En este capítulo, aprendí que antes de aplicar un algoritmo de búsqueda hay que definir correctamente el problema. Esto incluye identificar el `initial state`, las `actions`, el `transition model`, el `goal test`, el `path cost` y el `state space`. Sin esta formulación, no se puede evaluar correctamente si una solución es válida, óptima o eficiente.
+1. Problem 3.9: búsqueda de camino más corto en un plano con obstáculos poligonales.
+2. Problem 3.11: problema de Missionaries and Cannibals.
 
-El assignment también permitió comparar diferentes estrategias de `Search`, incluyendo métodos de `uninformed search` e `informed search`. La diferencia principal es que los métodos informados usan una `heuristic` para guiar la búsqueda hacia soluciones prometedoras.
-
----
-
-## AI concepts used
-
-Los conceptos principales de Artificial Intelligence utilizados en este assignment fueron:
-
-- `Problem formulation`
-- `Initial state`
-- `Actions`
-- `Transition model`
-- `Goal test`
-- `Path cost`
-- `State space`
-- `Search tree`
-- `Search graph`
-- `Frontier`
-- `Explored set`
-- `Node expansion`
-- `Completeness`
-- `Optimality`
-- `Time complexity`
-- `Space complexity`
-- `Uninformed search`
-- `Breadth-First Search (BFS)`
-- `Depth-First Search (DFS)`
-- `Uniform-Cost Search (UCS)`
-- `Informed search`
-- `Greedy Best-First Search`
-- `A* Search`
-- `Heuristic function`
-- `Admissibility`
-- `Consistency`
+- [Código del assignment](code/)
+- [Evidencia del assignment](evidence/)
 
 ---
 
-## Representación del problema
+## Explicación breve
 
-El problema se representó como una búsqueda en un `state space`. Cada estado representa una configuración posible del problema, y cada acción mueve al agente de un estado a otro.
+El assignment trabajó la idea central de Search en Artificial Intelligence: formular un problema como un espacio de estados y luego aplicar un algoritmo para encontrar una solución. En el primer problema, se analizó una escena con obstáculos poligonales, un estado inicial S y un estado meta G. La solución consistió en reducir el espacio continuo del plano a un conjunto finito de puntos relevantes, principalmente los vértices visibles de los polígonos. Luego se construyó un grafo de visibilidad y se aplicó A* Search usando distancia euclidiana como heuristic function.
 
-La formulación general fue:
+Los componentes principales fueron:
 
 | Elemento | Descripción |
 |---|---|
-| `Initial state` | Estado donde comienza el problema. |
-| `Actions` | Conjunto de movimientos u operaciones posibles desde un estado. |
-| `Transition model` | Define el resultado de aplicar una acción a un estado. |
-| `Goal test` | Verifica si un estado cumple la condición de meta. |
-| `Path cost` | Costo acumulado de llegar a un estado. |
-| `State space` | Conjunto de todos los estados alcanzables. |
+| Initial state | Punto inicial S. |
+| Goal test | Llegar al punto meta G. |
+| Actions | Moverse a un vértice visible o al objetivo si no hay obstáculo. |
+| Transition model | Cambiar de un punto visible a otro. |
+| Path cost | Distancia euclidiana acumulada del camino. |
+| Heuristic | Distancia en línea recta hasta la meta. |
 
-Esta representación fue importante porque los algoritmos de `Search` no resuelven problemas directamente en lenguaje natural. Primero necesitan que el problema esté formalizado de manera precisa.
-
----
-
-## Approach / metodología
-
-La metodología del assignment consistió en definir el problema como un `Search problem` y luego aplicar uno o más algoritmos de búsqueda para encontrar una solución.
-
-El proceso general fue:
-
-1. Definir el `initial state`.
-2. Definir las `actions` disponibles.
-3. Crear o describir el `transition model`.
-4. Definir el `goal test`.
-5. Establecer el `path cost`.
-6. Implementar o analizar algoritmos de `Search`.
-7. Comparar resultados según:
-   - cantidad de nodos expandidos,
-   - costo de la solución,
-   - tiempo de ejecución,
-   - memoria utilizada,
-   - optimalidad de la solución.
-8. Validar que el camino encontrado realmente llegue al `goal state`.
-
-Si se usó `A* Search`, también fue necesario definir una `heuristic function` y analizar si era `admissible` y/o `consistent`.
+En el segundo problema, se modeló Missionaries and Cannibals como un problema de búsqueda discreta. Cada estado se representó como una terna (m, c, b), donde m es la cantidad de misioneros en la orilla izquierda, c es la cantidad de caníbales en la orilla izquierda y b indica la posición del bote. Se utilizó BFS para encontrar una solución óptima porque todas las acciones tenían el mismo costo.
 
 ---
 
-## Uninformed Search
+## Reflexión
 
-Los algoritmos de `uninformed search` no tienen información adicional sobre qué tan cerca está un estado de la meta. Solo usan la estructura del problema.
-
-Ejemplos trabajados o relacionados:
-
-- `Breadth-First Search (BFS)`: explora primero los nodos menos profundos.
-- `Depth-First Search (DFS)`: explora profundamente antes de retroceder.
-- `Uniform-Cost Search (UCS)`: expande el nodo con menor `path cost`.
-
-Estos algoritmos son útiles para entender la base de la búsqueda, pero pueden ser ineficientes si el `state space` es grande.
-
----
-
-## Informed Search and heuristics
-
-Los algoritmos de `informed search` usan una `heuristic function` para estimar qué tan cerca está un estado de la meta.
-
-Ejemplos importantes:
-
-- `Greedy Best-First Search`: selecciona el nodo que parece estar más cerca de la meta según la `heuristic`.
-- `A* Search`: combina el costo acumulado con la estimación heurística.
-
-La idea central de A* puede resumirse como:
-
-```text
-f(n) = g(n) + h(n)
+Este assignment me ayudó a entender que resolver un problema de AI empieza antes de programar. Primero hay que definir correctamente el initial state, las actions, el transition model, el goal test y el path cost. Si esa formulación está mal, el algoritmo puede correr, pero no necesariamente resolver el problema correcto. Uno de los retos principales fue entender cómo convertir un problema continuo, como el plano con obstáculos poligonales, en un problema discreto que pudiera resolverse con búsqueda. La idea de usar vértices visibles fue importante porque redujo un espacio infinito de posibles posiciones a un grafo finito y manejable. Otro reto fue distinguir cuándo usar A* Search y cuándo usar BFS. En el problema de obstáculos, A* fue útil porque la distancia euclidiana servía como una heurística informativa. En Missionaries and Cannibals, BFS fue suficiente porque el espacio de estados era pequeño y todas las acciones tenían el mismo costo. También aprendí la importancia de evitar estados repetidos. En problemas como Missionaries and Cannibals, si no se usa un conjunto de estados visitados, la búsqueda puede entrar en ciclos, moviendo personas de un lado al otro sin progresar. De este assignment aprendí que los algoritmos de búsqueda no son solamente fórmulas. Su efectividad depende de cómo se representa el problema, cómo se definen los estados y cómo se controla la exploración del espacio de búsqueda.

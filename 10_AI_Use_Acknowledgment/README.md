@@ -1,70 +1,54 @@
-# Acknowledgment of AI Use
+# Reconocimiento del uso de AI
 
 ## Propósito de esta sección
 
-Esta sección reconoce de forma clara y honesta el uso de generative AI tools durante la preparación de este portfolio. El objetivo es cumplir con transparencia, responsabilidad académica e integridad intelectual.
-
-El uso de AI en este portfolio fue de apoyo, no de sustitución del aprendizaje. Las evidencias del curso, las decisiones finales, las reflexiones personales y la responsabilidad académica del contenido permanecen bajo mi criterio.
+Esta sección reconoce de forma clara y honesta el uso de herramientas de generative AI durante la preparación de este portfolio para el curso ICOM5015/CIIC5015 Artificial Intelligence. El propósito es cumplir con transparencia, responsabilidad académica e integridad intelectual. El uso de AI fue de apoyo, no de sustitución del aprendizaje ni de la responsabilidad personal sobre el trabajo entregado.
 
 ---
 
-## AI tool used
+## Herramienta utilizada
+
+La herramienta de AI utilizada fue:
 
 - ChatGPT
 
 ---
 
-## Declaration of AI Use
+## Cómo utilicé AI
 
-I used ChatGPT as a learning assistant to help brainstorm ideas, clarify course concepts, organize my portfolio structure, revise wording, and improve the clarity of my reflections. I did not use AI as a replacement for my own learning or responsibility.
+Utilicé ChatGPT como asistente de aprendizaje durante la preparación del portfolio. En particular, lo utilicé para:
 
-The final organization, interpretation, examples, evidence selection, and conclusions are my own. I reviewed, edited, and verified the AI-assisted output to ensure accuracy, originality, and consistency with the course concepts, my actual coursework, and academic integrity expectations.
+- generar ideas iniciales,
+- aclarar conceptos del curso,
+- organizar secciones del portfolio,
+- mejorar redacción,
+- resumir aportaciones,
+- revisar estructura de los README,
+- conectar actividades con conceptos de Artificial Intelligence,
+- pensar en fortalezas, áreas de mejora y reflexiones.
 
----
-
-## Explicación personal
-
-Usé ChatGPT como apoyo para organizar el portfolio, aclarar conceptos del curso y mejorar la redacción de algunas reflexiones. También lo utilicé para estructurar secciones como Course Overview, Programming Assignments, Quizzes, Essays and Forums, Self-Assessment and Final Portfolio Reflection Addendum.
-
-Sin embargo, el portfolio final no debe entenderse como un trabajo hecho automáticamente por AI. Yo soy responsable de revisar el contenido, añadir evidencia real, eliminar placeholders, verificar que las explicaciones sean correctas y asegurar que cada sección represente mi aprendizaje en ICOM5015/CIIC5015 Artificial Intelligence.
-
-También reconozco que las herramientas de AI pueden cometer errores, omitir información o generar texto que suene correcto sin estar completamente validado. Por esa razón, revisé el material generado y lo conecté con los temas trabajados en el curso, incluyendo rational agents, Search, CSP, Adversarial Search, Logic Agents, LLMs, Hybrid systems and ethics.
-
----
-
-## Qué hice personalmente
-
-Mi responsabilidad personal incluyó:
-
-- Seleccionar qué trabajos y evidencias incluir en el portfolio.
-- Revisar que las secciones reflejaran mis actividades reales del curso.
-- Editar el lenguaje para que representara mi aprendizaje.
-- Verificar los conceptos técnicos antes de incluirlos.
-- Añadir o planificar evidencia como screenshots, PDFs, notebooks, outputs o links.
-- Reconocer áreas donde todavía necesito mejorar.
-- Mantener transparencia sobre el uso de AI.
+También lo utilicé como apoyo para organizar contenido relacionado con rational agents, PEAS, Search, CSP, Adversarial Search, Logic Agents, LLMs, Hybrid systems y ética en AI.
 
 ---
 
-## Limitaciones y verificación
+## Responsabilidad personal
 
-Aunque ChatGPT fue útil para organizar ideas y mejorar claridad, reconozco que sus respuestas no son automáticamente correctas. Por eso, antes de entregar el portfolio debo:
+Aunque utilicé ChatGPT como apoyo, la organización final, interpretación, selección de evidencia, ejemplos, conclusiones y decisiones de contenido son mías.
 
-- Revisar que no queden placeholders como [Completar], [Añadir] o [0–10].
-- Confirmar que no se mencionen trabajos que no hice.
-- Verificar que los conceptos técnicos estén correctos.
-- Añadir evidencia real en las carpetas correspondientes.
-- Eliminar o ajustar cualquier sección que no pueda respaldar con evidencia.
-- Asegurar que el portfolio cumpla con las instrucciones del profesor.
+Revisé y edité el contenido generado con ayuda de AI para asegurar que fuera consistente con:
+
+- mi experiencia real en el curso,
+- los conceptos trabajados en ICOM5015/CIIC5015,
+- las evidencias disponibles,
+- las instrucciones del profesor,
+- las expectativas de integridad académica.
+
+También soy responsable de verificar que no haya contenido inventado, evidencia falsa, links incorrectos o afirmaciones que no pueda respaldar.
 
 ---
 
-## Checklist final
+## Declaración final
 
-- [ ] Mencioné qué AI tool usé.
-- [ ] Expliqué cómo la usé.
-- [ ] Aclaré que la interpretación final y las conclusiones son mías.
-- [ ] Revisé que no haya contenido inventado o no verificado.
-- [ ] Añadí evidencia real para respaldar las secciones del portfolio.
-- [ ] Eliminé placeholders antes de entregar.
-- [ ] Confirmé que el uso de AI fue transparente y responsable.
+Utilicé ChatGPT como herramienta de apoyo para brainstorming, aclaración de ideas, organización del portfolio, revisión de redacción y desarrollo de reflexiones. La organización final, interpretación, ejemplos, evidencia y conclusiones son mías. Revisé y edité el contenido asistido por AI para asegurar exactitud, originalidad y consistencia con los conceptos del curso y con las expectativas de integridad académica.
+
+Este portfolio representa mi comprensión, juicio y responsabilidad intelectual como estudiante.

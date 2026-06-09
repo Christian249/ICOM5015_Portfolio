@@ -2,60 +2,29 @@
 
 ## Propósito de esta sección
 
-Esta sección resume cómo los quizzes reforzaron mi comprensión de los temas principales del curso ICOM5015/CIIC5015 Artificial Intelligence. En vez de listar solamente notas o scores, esta sección explica qué conceptos practiqué, qué dudas pude identificar y cómo los quizzes me ayudaron a prepararme para assignments, demos y exámenes.
-
-Los quizzes funcionaron como checkpoints de aprendizaje. Me permitieron confirmar si realmente estaba entendiendo conceptos como `rational agents`, `Search`, `heuristics`, `CSP`, `Adversarial Search`, `Logic Agents`, `LLMs` and `Prompt Engineering`.
+Esta sección resume mi desempeño en los quizzes del curso ICOM5015/CIIC5015 Artificial Intelligence y reflexiona sobre cómo estas evaluaciones ayudaron a reforzar mi comprensión del material. Los quizzes fueron importantes porque me permitieron practicar conceptos clave por capítulo, identificar áreas débiles y prepararme mejor para el Midterm Exam y el Final Exam.
 
 ---
 
-## Quizzes por tema
+## Quizzes incluidos
 
-- [Chapter 1 - Introduction](Chapter_1_Introduction/)
-- [Chapter 2 - Agents](Chapter_2_Agents/)
-- [LLMs and Prompt Engineering](LLMs_and_Prompt_Engineering/)
-- [Chapter 3 - Search](Chapter_3_Search/)
-- [Chapter 4 - Beyond Classical Search](Chapter_4_Beyond_Classical_Search/)
-- [Chapter 5 - Adversarial Search](Chapter_5_Adversarial_Search/)
-- [Chapter 6 - CSP](Chapter_6_CSP/)
-- [Chapter 7 - Logic Agents](Chapter_7_Logic_Agents/)
-
----
-
-## Resumen de conceptos reforzados
-
-| Área | Conceptos principales reforzados | Por qué fue importante |
-|---|---|---|
-| `Chapter 1 - Introduction` | `Artificial Intelligence`, `rational agents`, enfoques de AI, `Turing Test`, historia y fundamentos interdisciplinarios | Me ayudó a entender que AI es más amplia que herramientas modernas como ChatGPT. |
-| `Chapter 2 - Agents` | `PEAS`, `agent function`, `agent program`, `task environment`, `sensors`, `actuators` | Me ayudó a describir formalmente un agente antes de resolver problemas. |
-| `LLMs and Prompt Engineering` | `LLMs`, `Generative AI`, `prompt engineering`, `hallucinations`, `Hybrid systems`, uso responsable | Me ayudó a usar AI generativa de forma crítica, no como fuente infalible. |
-| `Chapter 3 - Search` | `initial state`, `actions`, `goal test`, `path cost`, `BFS`, `DFS`, `UCS`, `A*`, `heuristics` | Me ayudó a entender cómo formular problemas y escoger algoritmos de búsqueda. |
-| `Chapter 4 - Beyond Classical Search` | `hill climbing`, `simulated annealing`, `local beam search`, `genetic algorithms`, `evaluation function` | Me ayudó a entender soluciones aproximadas cuando el espacio de búsqueda es grande. |
-| `Chapter 5 - Adversarial Search` | `minimax`, `alpha-beta pruning`, `utility function`, `game tree`, `expectiminimax` | Me ayudó a razonar sobre decisiones cuando hay oponentes. |
-| `Chapter 6 - CSP` | `variables`, `domains`, `constraints`, `backtracking`, `arc consistency`, `MRV`, `LCV` | Me ayudó a modelar problemas donde la solución debe cumplir restricciones. |
-| `Chapter 7 - Logic Agents` | `knowledge base`, `syntax`, `semantics`, `entailment`, `inference`, `resolution`, `forward chaining`, `backward chaining` | Me ayudó a entender cómo un agente puede razonar con conocimiento explícito. |
+1. Chapter 1 - Introduction
+2. Chapter 2 - Agents
+3. LLMs and Prompt Engineering
+4. Chapter 3 - Search
+5. Chapter 4 - Beyond Classical Search
+6. Chapter 5 - Adversarial Search
+7. Chapter 6 - CSP
+8. Chapter 7 - Logic Agents
 
 ---
 
-## Estructura recomendada para la evidencia
+## Resumen de desempeño
 
-Cada folder de quiz puede incluir una carpeta `evidence/` con:
-
-- screenshots del quiz,
-- score o resumen de desempeño,
-- preguntas corregidas,
-- notas personales,
-- explicaciones de errores,
-- conceptos que tuve que repasar,
-- reflexión breve sobre el aprendizaje.
-
-La meta no es mostrar solamente que completé el quiz, sino demostrar cómo el quiz reforzó mi comprensión del tema.
+En general, mi desempeño en los quizzes fue positivo. Obtuve varias puntuaciones perfectas o altas en temas como LLMs, Prompt Engineering, CSP, Adversarial Search, Resolution, Forward Chaining, Backward Chaining y varios quizzes de videos de los capítulos. También tuve áreas donde el desempeño fue más bajo. En particular, algunos quizzes de Chapter 4 - Beyond Classical Search, como Hill climbing and heuristic functions, Simulated annealing quiz and local beam search y Genetic Algorithms, fueron más retantes. Estos resultados me ayudaron a identificar que necesitaba reforzar mejor los métodos de local search, sus limitaciones y cuándo conviene usar cada algoritmo. Además, hubo un quiz de Chapter 2 - Agents donde mi puntuación fue muy baja. Ese resultado fue importante porque me mostró que entender conceptos como agents, environments, PEAS, performance measure, sensors and actuators requiere leer con cuidado las preguntas y no asumir respuestas por intuición. A pesar de esos resultados bajos, los quizzes posteriores muestran progreso. Por ejemplo, mejoré en temas de Search, Adversarial Search, CSP and Logic Agents, obteniendo puntuaciones altas en varios quizzes relacionados con esos temas.
 
 ---
 
-## Reflexión general
+## Reflexión
 
-Los quizzes funcionaron como checkpoints para confirmar si realmente estaba entendiendo los conceptos del curso. También me ayudaron a identificar temas que necesitaban más práctica, especialmente cuando las preguntas requerían distinguir entre conceptos parecidos como `admissibility` vs. `consistency`, `forward chaining` vs. `backward chaining`, `uninformed search` vs. `informed search`, o `entailment` vs. `inference`.
-
-Una de las cosas más útiles de los quizzes fue que me obligaron a estudiar con más precisión. En Artificial Intelligence, muchos términos parecen similares, pero tienen diferencias importantes. Por ejemplo, una `heuristic` puede ser útil sin necesariamente ser `admissible`, y un algoritmo puede ser completo sin ser óptimo. Estas diferencias son esenciales para analizar correctamente un sistema de AI.
-
-En general, esta sección demuestra mi progreso conceptual durante el curso. Los quizzes me ayudaron a prepararme para los `programming assignments`, las discusiones, los exámenes y la reflexión final del portfolio.
+Los quizzes me ayudaron a estudiar de forma constante durante el semestre. Cada quiz funcionó como una verificación rápida de qué conceptos entendía bien y cuáles necesitaba repasar. Una de las cosas que más reforcé fue la diferencia entre memorizar definiciones y saber aplicarlas. Por ejemplo, en Search, no basta con saber que A* Search usa una heurística; también hay que entender el rol de g(n), h(n) and f(n)=g(n)+h(n). En CSP, no basta con reconocer el nombre del tema; hay que poder identificar variables, domains, constraints, MRV, LCV and Forward Checking. Los quizzes también me ayudaron a detectar confusiones entre conceptos parecidos, como Tree Search and Graph Search, Goal-Based Agent and Utility-Based Agent, o syntax and semantics. Esto fue útil porque esas diferencias aparecieron luego en repasos y evaluaciones más completas. En los temas de LLMs, los quizzes reforzaron la importancia de no confiar ciegamente en respuestas generadas por AI. Conceptos como hallucinations, grounding, verificación y Hybrid systems me ayudaron a conectar la AI moderna con los fundamentos clásicos del curso.En general, los quizzes reforzaron mi aprendizaje porque sirvieron como práctica, diagnóstico y preparación. Me ayudaron a ver qué temas dominaba mejor, como LLMs, CSP and Adversarial Search, y qué temas debía reforzar, especialmente Beyond Classical Search y algunas partes iniciales de Agents.
